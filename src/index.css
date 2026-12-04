@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #1F4E82;
+  --color-ocean: #2A70B5;
+  --color-sky: #6FA9D2;
+}
+
+body {
+  direction: rtl;
+  font-family: system-ui, -apple-system, sans-serif;
+}
