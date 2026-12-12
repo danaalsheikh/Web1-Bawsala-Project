@@ -19,8 +19,7 @@ export default function Documents() {
       <PageHero
         title="وثائق السفر"
         description="كل ما تحتاج إلى تجهيزه قبل بدء رحلتك."
-        image="/images/documents.jpg"
-      />
+       />
 
       <div className="mx-auto max-w-7xl px-5 py-8">
         <NoticeBanner />
