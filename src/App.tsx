@@ -5,6 +5,7 @@ import Footer from "./components/Footer";
 
 import Documents from "./pages/Documents";
 import Crossings from "./pages/Crossings";
+import Canada from "./pages/Canada";
 
 export default function App() {
   return (
@@ -14,12 +15,11 @@ export default function App() {
         <Navbar />
 
         <div className="flex-grow">
-
           <Routes>
             <Route path="/documents" element={<Documents />} />
             <Route path="/crossings" element={<Crossings />} />
+            <Route path="/destinations/canada" element={<Canada />} />
           </Routes>
-
         </div>
 
         <Footer />
