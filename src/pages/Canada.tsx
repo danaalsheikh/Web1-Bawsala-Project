@@ -62,19 +62,14 @@ export default function Canada() {
           <div className="flex justify-center">
 
             <div className="w-full max-w-sm rounded-3xl border border-white/20 bg-white/10 p-6 backdrop-blur-sm md:p-10">
+          
+          <img
+           src="/images/canada.jpg"
+          alt="الجبال والبحيرات الطبيعية في كندا"
+           className="h-64 w-full rounded-2xl object-cover shadow-xl"
 
-              <div className="flex h-44 overflow-hidden rounded-2xl bg-white shadow-xl">
-
-                <div className="w-1/4 bg-[#D52B1E]"></div>
-
-                <div className="flex flex-1 items-center justify-center text-6xl">
-                  🍁
-                </div>
-
-                <div className="w-1/4 bg-[#D52B1E]"></div>
-
-              </div>
-
+           />
+              
               <div className="mt-6 text-center">
 
                 <h2 className="text-xl font-bold tracking-widest">
