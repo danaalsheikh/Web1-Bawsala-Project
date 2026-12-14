@@ -40,7 +40,7 @@ export default function CurrencyConverter() {
 
   let result = "";
   if (amount !== "" && rates[from]) {
-    result = (Number(amount) / rates[from] * rates[to]).toFixed(2);
+    result = ((Number(amount) / rates[from]) * rates[to]).toFixed(2);
   }
 
   return (
@@ -51,7 +51,9 @@ export default function CurrencyConverter() {
 
       <div className="bg-white rounded-xl shadow p-6 my-6 max-w-md mx-auto flex flex-col gap-4">
         <input
-          type="number" placeholder="اكتب المبلغ" value={amount}
+          type="number"
+          placeholder="اكتب المبلغ"
+          value={amount}
           onChange={(e) => setAmount(e.target.value)}
           className="border rounded-lg p-2"
         />
@@ -63,7 +65,10 @@ export default function CurrencyConverter() {
           {result} {result && to}
         </p>
 
-        <a href="https://www.exchangerate-api.com" className="text-ocean underline text-sm text-center">
+        <a
+          href="https://www.exchangerate-api.com"
+          className="text-ocean underline text-sm text-center"
+        >
           Rates By Exchange Rate API
         </a>
       </div>
