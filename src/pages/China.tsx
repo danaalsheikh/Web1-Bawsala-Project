@@ -1,8 +1,8 @@
 function InfoCard(){
   return(
-    <div className="p-6 rounded-xl shadow flex flex-col justify-start bg-white ">
+    <div id="infoCard" className="scroll-mt-24 p-6 rounded-xl shadow flex flex-col justify-start bg-white ">
       <h2 className="text-navy text-2xl font-bold">معلومات سريعة:</h2>
-      <div className="text-slate-600">
+      <div  className="text-slate-600">
       <p>العاصمة:بكين</p>
       <p>العملة: اليوان</p>
       <p>اللغة: الصينية (الماندرين)</p>
@@ -15,7 +15,7 @@ function InfoCard(){
 
   function RequiredDocuments(){
     return(
-      <div className="p-6 rounded-xl shadow flex flex-col justify-start bg-white ">
+      <div id="reuiredDocuments" className="scroll-mt-24 p-6 rounded-xl shadow flex flex-col justify-start bg-white ">
       <h2 className="text-navy text-2xl font-bold">الأوراق المطلوبة</h2>
       <div className="text-slate-600">
       <p>جواز السفر</p>
@@ -32,7 +32,7 @@ function InfoCard(){
 
   function ToGetThere(){
     return(
-      <div  className="p-6 rounded-xl shadow flex flex-col justify-start bg-white ">
+      <div id="toGetThere"  className="scroll-mt-24 p-6 rounded-xl shadow flex flex-col justify-start bg-white ">
         <h2 className="text-navy text-2xl font-bold">طريقة الوصول</h2>
         <p className="text-slate-600"> الرحلات المتاحة من الأردن، وطريق السفر من الضفة (جسر الملك حسين ← عمّان ← الصين)</p>
       </div>
@@ -41,7 +41,7 @@ function InfoCard(){
 
   function Advices(){
     return(
-      <div className="p-6 rounded-xl shadow flex flex-col justify-start bg-white ">
+      <div id="advices" className="scroll-mt-24 p-6 rounded-xl shadow flex flex-col justify-start bg-white ">
       <h2 className="text-navy text-2xl font-bold">نصائح عملية</h2>
       <div className="text-slate-600">
       <p>معظم التطبيقات وتطبيقات التواصل الاجتماعي (مثل واتساب، وفيسبوك، وخرائط جوجل، وغيرها) لا تعمل في الصين ويمكنك الاستعاضة عنها ببدائل مثل (ويشات، Gaode Map)، أو استعمال VPN بحذر.</p>
@@ -58,7 +58,7 @@ function InfoCard(){
   function WordsCard(props:{title:string; words: string[]}){
     return(
       <section>
-       <h2 className="text-navy text-2xl font-bold">{props.title}</h2>
+       <h2 className="text-navy text-xl font-bold">{props.title}</h2>
         <div className="text-slate-600">
           {props.words.map((word)=>(<p key={word}>{word}</p>))}
 
@@ -71,7 +71,9 @@ function InfoCard(){
 
   function Words(){
     return(
-       <div className="p-6 rounded-xl shadow grid grid-cols-1 gap-4 bg-white md:grid-cols-2">
+       
+      <div id="words" className="scroll-mt-24 p-6 rounded-xl shadow grid grid-cols-1 gap-4 bg-white md:grid-cols-2">
+      <h2 className="text-navy text-2xl font-bold  md:col-span-2">كلمات صينية مفيدة</h2>
       <WordsCard title="التحيات والمجاملات" words={[
         "你好 (Nǐ hǎo) — ني هاو: مرحباً.",
         "谢谢 (Xièxie) — شيه شيه: شكراً.",
@@ -111,6 +113,7 @@ function InfoCard(){
           
 
       </div>
+      
     );
   }
 
@@ -127,7 +130,7 @@ function InfoCard(){
 
   function SugPlaces(){
     return(
-     <div className="p-6 rounded-xl shadow grid justify-items-center gap-6 bg-white">
+     <div id="sugPlaces" className="scroll-mt-24 p-6 rounded-xl shadow grid justify-items-center gap-6 bg-white">
       <h2 className="text-navy text-2xl font-bold">أماكن مقترحة</h2>
       <div className="text-slate-600 flex flex-col gap-8 text-center">
         <PlaceCard name="بكين" description="عاصمة تجمع بين التاريخ (سور الصين العظيم) والحداثة." image="/images/Beijing.jpg" />
@@ -144,7 +147,7 @@ function InfoCard(){
 
   function ImportantInfo(){
     return(
-      <div className="p-6 rounded-xl shadow flex flex-col justify-start bg-white ">
+      <div id="imprtantInfo" className="scroll-mt-24 p-6 rounded-xl shadow flex flex-col justify-start bg-white ">
       <h2 className="text-navy text-2xl font-bold">معلومات هامة لرحلتك:</h2>
       <div className="text-slate-600">
       <p>أفضل وقت للزيارة: فصلا الربيع والخريف.</p>
@@ -166,6 +169,21 @@ export default function China() {
   <p className="text-sky mt-2">الصين دولة تجمع بين التقنية والحداثة والتاريخ العريق وهي دولة كبيرة جدًا يسافر إليها الزوار غالبًا للدراسة والتجارة.
 </p>
 </div>
+<div className="flex flex-wrap justify-center gap-4 py-4 px-6 bg-slate-100">
+
+    <a href="#infoCard" className="text-navy font-semibold hover:text-ocean transition-colors"> معلومات سريعة</a>
+
+    <a href="#reuiredDocuments" className="text-navy font-semibold hover:text-ocean transition-colors">  الأوراق المطلوبة</a>
+
+    <a href="#toGetThere" className="text-navy font-semibold hover:text-ocean transition-colors"> طريقة الوصول</a>
+
+    <a href="#advices" className="text-navy font-semibold hover:text-ocean transition-colors"> نصائح عملية</a>
+    <a href="#words" className="text-navy font-semibold hover:text-ocean transition-colors"> كلمات صينية مفيدة</a>
+
+    <a href="#sugPlaces" className="text-navy font-semibold hover:text-ocean transition-colors"> أماكن مقترحة </a>
+
+
+  </div>
 <div className="px-6 md:px-16 flex flex-col gap-6">
          <div className="p-6 flex flex-col md:flex-row gap-4 justify-evenly">
           <InfoCard />
