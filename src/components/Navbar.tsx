@@ -59,6 +59,7 @@ export default function Navbar() {
             <NavLink to="/travel-tips" className={navLinkClass}>نصائح السفر</NavLink>
             <NavLink to="/faq" className={navLinkClass}>الأسئلة الشائعة</NavLink>
             <NavLink to="/about-us" className={navLinkClass}>من نحن</NavLink>
+            <NavLink to="/login" className="bg-ocean text-white px-4 py-2 rounded-lg text-sm font-medium">تسجيل الدخول</NavLink>
           </div>
 
           {/* زر الموبايل */}
@@ -101,6 +102,7 @@ export default function Navbar() {
             <Link to="/travel-tips" onClick={() => setMenuOpen(false)} className="block py-1 text-sm">نصائح السفر</Link>
             <Link to="/faq" onClick={() => setMenuOpen(false)} className="block py-1 text-sm">الأسئلة الشائعة</Link>
             <Link to="/about-us" onClick={() => setMenuOpen(false)} className="block py-1 text-sm">من نحن</Link>
+            <Link to="/login" onClick={() => setMenuOpen(false)} className="block py-1 text-sm">تسجيل الدخول</Link>
           </div>
         </div>
       )}
